@@ -1,0 +1,6 @@
+{
+  "name": "Text to Speech & Creative Studio",
+  "description": "Convert text to lifelike speech, experience real-time two-way voice conversations with Gemini Live API, and animate images into cinematic video with Veo.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
